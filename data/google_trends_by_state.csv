@@ -1,0 +1,511 @@
+year,state,search_term,interest_0_to_100
+2026,AK,pokemon cards,46
+2026,AL,pokemon cards,40
+2026,AR,pokemon cards,41
+2026,AZ,pokemon cards,57
+2026,CA,pokemon cards,60
+2026,CO,pokemon cards,48
+2026,CT,pokemon cards,48
+2026,DC,pokemon cards,23
+2026,DE,pokemon cards,45
+2026,FL,pokemon cards,51
+2026,GA,pokemon cards,40
+2026,HI,pokemon cards,100
+2026,IA,pokemon cards,45
+2026,ID,pokemon cards,51
+2026,IL,pokemon cards,49
+2026,IN,pokemon cards,52
+2026,KS,pokemon cards,49
+2026,KY,pokemon cards,56
+2026,LA,pokemon cards,41
+2026,MA,pokemon cards,45
+2026,MD,pokemon cards,42
+2026,ME,pokemon cards,42
+2026,MI,pokemon cards,52
+2026,MN,pokemon cards,54
+2026,MO,pokemon cards,49
+2026,MS,pokemon cards,33
+2026,MT,pokemon cards,38
+2026,NC,pokemon cards,47
+2026,ND,pokemon cards,50
+2026,NE,pokemon cards,47
+2026,NH,pokemon cards,51
+2026,NJ,pokemon cards,48
+2026,NM,pokemon cards,49
+2026,NV,pokemon cards,60
+2026,NY,pokemon cards,46
+2026,OH,pokemon cards,49
+2026,OK,pokemon cards,50
+2026,OR,pokemon cards,60
+2026,PA,pokemon cards,51
+2026,RI,pokemon cards,46
+2026,SC,pokemon cards,45
+2026,SD,pokemon cards,40
+2026,TN,pokemon cards,43
+2026,TX,pokemon cards,52
+2026,UT,pokemon cards,59
+2026,VA,pokemon cards,50
+2026,VT,pokemon cards,40
+2026,WA,pokemon cards,66
+2026,WI,pokemon cards,54
+2026,WV,pokemon cards,50
+2026,WY,pokemon cards,46
+2026,AK,sports cards,26
+2026,AL,sports cards,29
+2026,AR,sports cards,37
+2026,AZ,sports cards,34
+2026,CA,sports cards,37
+2026,CO,sports cards,30
+2026,CT,sports cards,32
+2026,DC,sports cards,20
+2026,DE,sports cards,44
+2026,FL,sports cards,35
+2026,GA,sports cards,27
+2026,HI,sports cards,36
+2026,IA,sports cards,42
+2026,ID,sports cards,32
+2026,IL,sports cards,39
+2026,IN,sports cards,39
+2026,KS,sports cards,46
+2026,KY,sports cards,41
+2026,LA,sports cards,30
+2026,MA,sports cards,40
+2026,MD,sports cards,31
+2026,ME,sports cards,42
+2026,MI,sports cards,49
+2026,MN,sports cards,61
+2026,MO,sports cards,45
+2026,MS,sports cards,26
+2026,MT,sports cards,45
+2026,NC,sports cards,32
+2026,ND,sports cards,58
+2026,NE,sports cards,50
+2026,NH,sports cards,43
+2026,NJ,sports cards,36
+2026,NM,sports cards,23
+2026,NV,sports cards,35
+2026,NY,sports cards,36
+2026,OH,sports cards,50
+2026,OK,sports cards,37
+2026,OR,sports cards,33
+2026,PA,sports cards,43
+2026,RI,sports cards,42
+2026,SC,sports cards,31
+2026,SD,sports cards,67
+2026,TN,sports cards,35
+2026,TX,sports cards,30
+2026,UT,sports cards,30
+2026,VA,sports cards,29
+2026,VT,sports cards,41
+2026,WA,sports cards,42
+2026,WI,sports cards,52
+2026,WV,sports cards,42
+2026,WY,sports cards,100
+2026,AK,one piece cards,38
+2026,AL,one piece cards,27
+2026,AR,one piece cards,32
+2026,AZ,one piece cards,41
+2026,CA,one piece cards,54
+2026,CO,one piece cards,30
+2026,CT,one piece cards,32
+2026,DC,one piece cards,17
+2026,DE,one piece cards,40
+2026,FL,one piece cards,37
+2026,GA,one piece cards,31
+2026,HI,one piece cards,100
+2026,IA,one piece cards,29
+2026,ID,one piece cards,32
+2026,IL,one piece cards,32
+2026,IN,one piece cards,29
+2026,KS,one piece cards,39
+2026,KY,one piece cards,35
+2026,LA,one piece cards,26
+2026,MA,one piece cards,31
+2026,MD,one piece cards,29
+2026,ME,one piece cards,23
+2026,MI,one piece cards,32
+2026,MN,one piece cards,35
+2026,MO,one piece cards,31
+2026,MS,one piece cards,20
+2026,MT,one piece cards,25
+2026,NC,one piece cards,29
+2026,ND,one piece cards,26
+2026,NE,one piece cards,32
+2026,NH,one piece cards,31
+2026,NJ,one piece cards,36
+2026,NM,one piece cards,33
+2026,NV,one piece cards,52
+2026,NY,one piece cards,29
+2026,OH,one piece cards,30
+2026,OK,one piece cards,40
+2026,OR,one piece cards,41
+2026,PA,one piece cards,27
+2026,RI,one piece cards,37
+2026,SC,one piece cards,27
+2026,SD,one piece cards,30
+2026,TN,one piece cards,28
+2026,TX,one piece cards,41
+2026,UT,one piece cards,44
+2026,VA,one piece cards,32
+2026,VT,one piece cards,24
+2026,WA,one piece cards,43
+2026,WI,one piece cards,31
+2026,WV,one piece cards,34
+2026,WY,one piece cards,55
+2026,AK,funko pop,57
+2026,AL,funko pop,69
+2026,AR,funko pop,60
+2026,AZ,funko pop,86
+2026,CA,funko pop,87
+2026,CO,funko pop,65
+2026,CT,funko pop,74
+2026,DC,funko pop,32
+2026,DE,funko pop,67
+2026,FL,funko pop,83
+2026,GA,funko pop,63
+2026,HI,funko pop,58
+2026,IA,funko pop,62
+2026,ID,funko pop,61
+2026,IL,funko pop,80
+2026,IN,funko pop,89
+2026,KS,funko pop,74
+2026,KY,funko pop,90
+2026,LA,funko pop,58
+2026,MA,funko pop,64
+2026,MD,funko pop,59
+2026,ME,funko pop,56
+2026,MI,funko pop,75
+2026,MN,funko pop,54
+2026,MO,funko pop,67
+2026,MS,funko pop,54
+2026,MT,funko pop,48
+2026,NC,funko pop,69
+2026,ND,funko pop,57
+2026,NE,funko pop,64
+2026,NH,funko pop,65
+2026,NJ,funko pop,80
+2026,NM,funko pop,78
+2026,NV,funko pop,100
+2026,NY,funko pop,71
+2026,OH,funko pop,78
+2026,OK,funko pop,73
+2026,OR,funko pop,64
+2026,PA,funko pop,76
+2026,RI,funko pop,83
+2026,SC,funko pop,62
+2026,SD,funko pop,61
+2026,TN,funko pop,74
+2026,TX,funko pop,91
+2026,UT,funko pop,83
+2026,VA,funko pop,68
+2026,VT,funko pop,44
+2026,WA,funko pop,74
+2026,WI,funko pop,63
+2026,WV,funko pop,86
+2026,WY,funko pop,83
+2026,AK,comic books,68
+2026,AL,comic books,56
+2026,AR,comic books,60
+2026,AZ,comic books,64
+2026,CA,comic books,63
+2026,CO,comic books,59
+2026,CT,comic books,60
+2026,DC,comic books,46
+2026,DE,comic books,63
+2026,FL,comic books,55
+2026,GA,comic books,49
+2026,HI,comic books,50
+2026,IA,comic books,57
+2026,ID,comic books,56
+2026,IL,comic books,52
+2026,IN,comic books,65
+2026,KS,comic books,77
+2026,KY,comic books,72
+2026,LA,comic books,53
+2026,MA,comic books,54
+2026,MD,comic books,53
+2026,ME,comic books,62
+2026,MI,comic books,60
+2026,MN,comic books,57
+2026,MO,comic books,61
+2026,MS,comic books,57
+2026,MT,comic books,55
+2026,NC,comic books,52
+2026,ND,comic books,52
+2026,NE,comic books,58
+2026,NH,comic books,63
+2026,NJ,comic books,54
+2026,NM,comic books,65
+2026,NV,comic books,66
+2026,NY,comic books,56
+2026,OH,comic books,56
+2026,OK,comic books,69
+2026,OR,comic books,72
+2026,PA,comic books,54
+2026,RI,comic books,60
+2026,SC,comic books,57
+2026,SD,comic books,54
+2026,TN,comic books,60
+2026,TX,comic books,58
+2026,UT,comic books,54
+2026,VA,comic books,54
+2026,VT,comic books,55
+2026,WA,comic books,57
+2026,WI,comic books,53
+2026,WV,comic books,65
+2026,WY,comic books,100
+2025,AK,pokemon cards,63
+2025,AL,pokemon cards,42
+2025,AR,pokemon cards,45
+2025,AZ,pokemon cards,63
+2025,CA,pokemon cards,71
+2025,CO,pokemon cards,53
+2025,CT,pokemon cards,50
+2025,DC,pokemon cards,26
+2025,DE,pokemon cards,46
+2025,FL,pokemon cards,55
+2025,GA,pokemon cards,47
+2025,HI,pokemon cards,100
+2025,IA,pokemon cards,50
+2025,ID,pokemon cards,52
+2025,IL,pokemon cards,59
+2025,IN,pokemon cards,57
+2025,KS,pokemon cards,52
+2025,KY,pokemon cards,58
+2025,LA,pokemon cards,41
+2025,MA,pokemon cards,50
+2025,MD,pokemon cards,52
+2025,ME,pokemon cards,45
+2025,MI,pokemon cards,55
+2025,MN,pokemon cards,59
+2025,MO,pokemon cards,48
+2025,MS,pokemon cards,31
+2025,MT,pokemon cards,45
+2025,NC,pokemon cards,54
+2025,ND,pokemon cards,65
+2025,NE,pokemon cards,46
+2025,NH,pokemon cards,53
+2025,NJ,pokemon cards,58
+2025,NM,pokemon cards,50
+2025,NV,pokemon cards,69
+2025,NY,pokemon cards,45
+2025,OH,pokemon cards,58
+2025,OK,pokemon cards,56
+2025,OR,pokemon cards,68
+2025,PA,pokemon cards,56
+2025,RI,pokemon cards,53
+2025,SC,pokemon cards,44
+2025,SD,pokemon cards,49
+2025,TN,pokemon cards,48
+2025,TX,pokemon cards,64
+2025,UT,pokemon cards,65
+2025,VA,pokemon cards,67
+2025,VT,pokemon cards,48
+2025,WA,pokemon cards,71
+2025,WI,pokemon cards,61
+2025,WV,pokemon cards,59
+2025,WY,pokemon cards,44
+2025,AK,sports cards,39
+2025,AL,sports cards,38
+2025,AR,sports cards,50
+2025,AZ,sports cards,42
+2025,CA,sports cards,42
+2025,CO,sports cards,36
+2025,CT,sports cards,48
+2025,DC,sports cards,22
+2025,DE,sports cards,51
+2025,FL,sports cards,40
+2025,GA,sports cards,36
+2025,HI,sports cards,55
+2025,IA,sports cards,62
+2025,ID,sports cards,48
+2025,IL,sports cards,51
+2025,IN,sports cards,51
+2025,KS,sports cards,51
+2025,KY,sports cards,62
+2025,LA,sports cards,40
+2025,MA,sports cards,47
+2025,MD,sports cards,40
+2025,ME,sports cards,67
+2025,MI,sports cards,66
+2025,MN,sports cards,78
+2025,MO,sports cards,49
+2025,MS,sports cards,36
+2025,MT,sports cards,64
+2025,NC,sports cards,39
+2025,ND,sports cards,84
+2025,NE,sports cards,64
+2025,NH,sports cards,59
+2025,NJ,sports cards,51
+2025,NM,sports cards,31
+2025,NV,sports cards,48
+2025,NY,sports cards,43
+2025,OH,sports cards,73
+2025,OK,sports cards,53
+2025,OR,sports cards,45
+2025,PA,sports cards,64
+2025,RI,sports cards,56
+2025,SC,sports cards,46
+2025,SD,sports cards,100
+2025,TN,sports cards,44
+2025,TX,sports cards,39
+2025,UT,sports cards,38
+2025,VA,sports cards,31
+2025,VT,sports cards,68
+2025,WA,sports cards,50
+2025,WI,sports cards,74
+2025,WV,sports cards,59
+2025,WY,sports cards,35
+2025,AK,one piece cards,57
+2025,AL,one piece cards,36
+2025,AR,one piece cards,42
+2025,AZ,one piece cards,47
+2025,CA,one piece cards,66
+2025,CO,one piece cards,40
+2025,CT,one piece cards,34
+2025,DC,one piece cards,20
+2025,DE,one piece cards,40
+2025,FL,one piece cards,42
+2025,GA,one piece cards,36
+2025,HI,one piece cards,100
+2025,IA,one piece cards,41
+2025,ID,one piece cards,40
+2025,IL,one piece cards,44
+2025,IN,one piece cards,37
+2025,KS,one piece cards,44
+2025,KY,one piece cards,46
+2025,LA,one piece cards,37
+2025,MA,one piece cards,37
+2025,MD,one piece cards,34
+2025,ME,one piece cards,38
+2025,MI,one piece cards,42
+2025,MN,one piece cards,48
+2025,MO,one piece cards,38
+2025,MS,one piece cards,29
+2025,MT,one piece cards,32
+2025,NC,one piece cards,35
+2025,ND,one piece cards,45
+2025,NE,one piece cards,42
+2025,NH,one piece cards,28
+2025,NJ,one piece cards,44
+2025,NM,one piece cards,43
+2025,NV,one piece cards,65
+2025,NY,one piece cards,35
+2025,OH,one piece cards,38
+2025,OK,one piece cards,43
+2025,OR,one piece cards,50
+2025,PA,one piece cards,33
+2025,RI,one piece cards,38
+2025,SC,one piece cards,36
+2025,SD,one piece cards,41
+2025,TN,one piece cards,39
+2025,TX,one piece cards,47
+2025,UT,one piece cards,58
+2025,VA,one piece cards,40
+2025,VT,one piece cards,28
+2025,WA,one piece cards,49
+2025,WI,one piece cards,39
+2025,WV,one piece cards,43
+2025,WY,one piece cards,41
+2025,AK,funko pop,52
+2025,AL,funko pop,57
+2025,AR,funko pop,54
+2025,AZ,funko pop,90
+2025,CA,funko pop,87
+2025,CO,funko pop,59
+2025,CT,funko pop,62
+2025,DC,funko pop,24
+2025,DE,funko pop,65
+2025,FL,funko pop,75
+2025,GA,funko pop,61
+2025,HI,funko pop,55
+2025,IA,funko pop,62
+2025,ID,funko pop,61
+2025,IL,funko pop,73
+2025,IN,funko pop,81
+2025,KS,funko pop,65
+2025,KY,funko pop,86
+2025,LA,funko pop,51
+2025,MA,funko pop,58
+2025,MD,funko pop,58
+2025,ME,funko pop,50
+2025,MI,funko pop,66
+2025,MN,funko pop,50
+2025,MO,funko pop,65
+2025,MS,funko pop,48
+2025,MT,funko pop,42
+2025,NC,funko pop,65
+2025,ND,funko pop,57
+2025,NE,funko pop,59
+2025,NH,funko pop,57
+2025,NJ,funko pop,80
+2025,NM,funko pop,77
+2025,NV,funko pop,100
+2025,NY,funko pop,64
+2025,OH,funko pop,76
+2025,OK,funko pop,76
+2025,OR,funko pop,57
+2025,PA,funko pop,78
+2025,RI,funko pop,72
+2025,SC,funko pop,61
+2025,SD,funko pop,53
+2025,TN,funko pop,68
+2025,TX,funko pop,91
+2025,UT,funko pop,74
+2025,VA,funko pop,60
+2025,VT,funko pop,40
+2025,WA,funko pop,69
+2025,WI,funko pop,60
+2025,WV,funko pop,78
+2025,WY,funko pop,61
+2025,AK,comic books,81
+2025,AL,comic books,76
+2025,AR,comic books,89
+2025,AZ,comic books,82
+2025,CA,comic books,85
+2025,CO,comic books,80
+2025,CT,comic books,70
+2025,DC,comic books,55
+2025,DE,comic books,73
+2025,FL,comic books,70
+2025,GA,comic books,72
+2025,HI,comic books,74
+2025,IA,comic books,80
+2025,ID,comic books,88
+2025,IL,comic books,74
+2025,IN,comic books,92
+2025,KS,comic books,89
+2025,KY,comic books,95
+2025,LA,comic books,77
+2025,MA,comic books,76
+2025,MD,comic books,75
+2025,ME,comic books,93
+2025,MI,comic books,83
+2025,MN,comic books,82
+2025,MO,comic books,89
+2025,MS,comic books,68
+2025,MT,comic books,70
+2025,NC,comic books,69
+2025,ND,comic books,87
+2025,NE,comic books,87
+2025,NH,comic books,77
+2025,NJ,comic books,75
+2025,NM,comic books,100
+2025,NV,comic books,82
+2025,NY,comic books,81
+2025,OH,comic books,80
+2025,OK,comic books,98
+2025,OR,comic books,95
+2025,PA,comic books,73
+2025,RI,comic books,95
+2025,SC,comic books,72
+2025,SD,comic books,83
+2025,TN,comic books,83
+2025,TX,comic books,86
+2025,UT,comic books,80
+2025,VA,comic books,74
+2025,VT,comic books,85
+2025,WA,comic books,84
+2025,WI,comic books,74
+2025,WV,comic books,93
+2025,WY,comic books,75
