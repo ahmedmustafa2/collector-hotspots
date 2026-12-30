@@ -110,7 +110,7 @@ def main():
     print("\nWA vs GA:\n", result.loc[["WA", "GA"], ["population_2025", "share_of_demand_2026", "share_of_demand_2025"]].round(2))
     print("\nWA per person vs GA: 2026 +%.0f%%, 2025 +%.0f%%" % tuple(
         (result.loc["WA", c] / result.loc["GA", c] - 1) * 100 for c in ("score_2026", "score_2025")))
-    print("Do the two years agree? Rank correlation:", round(result.score_2026.corr(result.score_2025, method="spearman"), 2))
+    print("Do the two years agree? Rank correlation:", round(result.score_2026.rank().corr(result.score_2025.rank()), 2))
 
 
 if __name__ == "__main__":

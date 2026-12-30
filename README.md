@@ -4,6 +4,8 @@
 
 The obvious answer is the states with the most people. This project checks that against what people search for on Google, and the obvious answer turns out to be wrong in some big states.
 
+The answer is on this page, so there's nothing to install.
+
 ![Map of the US showing how often people in each state search for collectibles](images/map.png)
 
 ## What I found
@@ -12,9 +14,9 @@ The obvious answer is the states with the most people. This project checks that 
 
 ![Georgia and Washington compared by population and by share of collector searches](images/georgia_vs_washington.png)
 
-**2. Five bigger states scored well above average two years in a row:** Nevada, Washington, California, Kentucky, and Arizona.
+**2. Five bigger states scored at least 10% above average two years in a row:** Nevada, Washington, California, Kentucky, and Arizona.
 
-**3. Five scored well below average two years in a row:** Mississippi, Georgia, Louisiana, Alabama, and Arkansas.
+**3. Five scored at least 15% below average two years in a row:** Mississippi, Georgia, Louisiana, Alabama, and Arkansas.
 
 ## What I would do with this
 
@@ -36,10 +38,19 @@ Start a small advertising test in Washington and Arizona. Run the same test in G
 
 ## Run it yourself
 
+This part is optional. It rebuilds the scores and both charts from the saved data.
+
+1. Install [Python](https://www.python.org/downloads/). On Windows, tick **Add python.exe to PATH** in the installer.
+2. Click the green **Code** button at the top of this page, choose **Download ZIP**, and unzip it.
+3. Open a terminal in the folder that contains `hotspots.py`. On Windows, right-click inside the folder and choose **Open in Terminal**.
+4. Run these two commands, one at a time:
+
 ```bash
-pip install pandas matplotlib
+python -m pip install pandas matplotlib
 python hotspots.py
 ```
+
+On a Mac, type `python3` instead of `python`. It worked if you see a list that starts with "Strong both years".
 
 The scores for every state are in [results/state_scores.csv](results/state_scores.csv).
 
